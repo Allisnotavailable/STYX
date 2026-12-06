@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "name": "ATLAS I",
+      "description": "An upcoming handheld gaming device engineered by STYX. Designed around portable performance, versatility, and an uncompromising gaming experience. Currently in development.",
+      "image": "atlas1.png",
+      "specs": {
+        "processor": "Broadcom BCM2712",
+        "gpu": "Broadcom VideoCore VII GPU",
+        "ram": "8GB",
+        "storage": "64-128GB",
+        "display": "7in touchscreen",
+        "battery": "9000mAh",
+        "operating_system": "LineageOS",
+        "connectivity": "Wi-Fi",
+        "cooling": "Active",
+        "controls": "Xbox style"
+      },
+      "price": "$349"
+    }
+  ]
+}
