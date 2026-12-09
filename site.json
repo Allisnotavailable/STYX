@@ -67,8 +67,8 @@
     "text": "Questions, ideas or press."
   },
   "images": {
-    "logo": "images/logo.png",
-    "hero": "images/atlas1.jpeg",
+    "logo": "logo.png",
+    "hero": "atlas1.jpeg",
     "heroInvert": "auto",
     "gallery": []
   },
