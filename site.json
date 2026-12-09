@@ -75,26 +75,26 @@
   "products": [],
   "futureProducts": [
     {
-      "id": "atlas-1",
-      "name": "ATLAS I",
+      "id": "titan-1",
+      "name": "TITAN I",
       "status": "In development",
-      "description": "An upcoming handheld gaming device engineered by STYX. Designed around portable performance, versatility, and an uncompromising gaming experience. Currently in development.",
-      "image": "images/atlas1.jpeg",
+      "description": "An upcoming handheld gaming device engineered by STYX. Designed around portable retro gaming, versatility, and an uncompromising gaming experience. Currently in development.",
+      "image": "images/titan1.jpeg",
       "images": [],
       "invert": "auto",
-      "price": "$349",
+      "price": "$149",
       "priceLabel": "Planned price",
       "specs": {
-        "processor": "Broadcom BCM2712",
-        "gpu": "Broadcom VideoCore VII GPU",
-        "ram": "8GB",
-        "storage": "64-128GB",
-        "display": "7in touchscreen",
-        "battery": "9000mAh",
-        "operating_system": "LineageOS",
-        "connectivity": "Wi-Fi",
-        "cooling": "Active",
-        "controls": "Xbox style"
+        "processor": "Rockchip RK3566",
+        "gpu": "Arm Mali-G52 2EE",
+        "ram": "1GB",
+        "storage": "16-64GB",
+        "display": "3.5in 480x320",
+        "battery": "4000mAh",
+        "operating_system": "linux",
+        "connectivity": "Wi-Fi 6",
+        "cooling": "Passive",
+        "controls": "2x hall effect"
       }
     }
   ],
