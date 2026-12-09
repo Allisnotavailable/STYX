@@ -1,0 +1,102 @@
+{
+  "_readme": "Edit this file to change the whole site. Keep it in the same folder as index.html. Images are file paths (put them in the images folder). 'invert' can be \"auto\", true or false.",
+  "site": {
+    "name": "STYX",
+    "tagline": "Android gaming handhelds",
+    "pill": "Android gaming handhelds",
+    "headline": "Amazing handhelds. Affordable prices.",
+    "intro": "We’re a team of three building Android gaming handhelds with one goal: amazing quality at prices that don’t lock anyone out.",
+    "notice": "This website is a showcase of what STYX makes. Nothing is sold on this site, and there are no official sellers yet.",
+    "footer": "Android gaming handhelds"
+  },
+  "about": {
+    "title": "Built by three, for players",
+    "text": "Our goal is simple: provide amazing quality handhelds for affordable prices.",
+    "values": [
+      {
+        "title": "Quality first",
+        "text": "Hardware that feels right in your hands."
+      },
+      {
+        "title": "Affordable",
+        "text": "Prices that don’t lock people out."
+      },
+      {
+        "title": "Android",
+        "text": "Your games, your apps, your library."
+      }
+    ]
+  },
+  "sections": {
+    "products": {
+      "title": "Products",
+      "sub": "What STYX makes today. Browse only; these aren’t sold on this site.",
+      "emptyTitle": "No products yet",
+      "emptyText": "Our first handheld is still in development. See it under Future products."
+    },
+    "future": {
+      "title": "Future products",
+      "sub": "What we’re building next. Tap a card for details.",
+      "emptyTitle": "Nothing announced yet",
+      "emptyText": "Future products will show up here."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "sub": ""
+    },
+    "sellers": {
+      "title": "Official sellers",
+      "sub": "Where to buy STYX products from a seller we’ve approved.",
+      "emptyTitle": "None yet",
+      "emptyText": "There are no official sellers right now. Until one is listed here, be careful with anyone claiming to be an official STYX seller."
+    },
+    "contact": {
+      "title": "Contact",
+      "sub": "Questions, ideas or press."
+    }
+  },
+  "patreon": {
+    "url": "https://www.patreon.com/STYX_TECH",
+    "title": "Help fund the next one",
+    "text": "We’re three people making handhelds at a price that makes sense. Support us on Patreon to help pay for prototypes, testing and production.",
+    "button": "Support STYX on Patreon"
+  },
+  "contact": {
+    "email": "styx.tech.team@gmail.com",
+    "title": "Contact",
+    "text": "Questions, ideas or press."
+  },
+  "images": {
+    "logo": "images/logo.png",
+    "hero": "images/atlas1.jpeg",
+    "heroInvert": "auto",
+    "gallery": []
+  },
+  "products": [],
+  "futureProducts": [
+    {
+      "id": "atlas-1",
+      "name": "ATLAS I",
+      "status": "In development",
+      "description": "An upcoming handheld gaming device engineered by STYX. Designed around portable performance, versatility, and an uncompromising gaming experience. Currently in development.",
+      "image": "images/atlas1.jpeg",
+      "images": [],
+      "invert": "auto",
+      "price": "$349",
+      "priceLabel": "Planned price",
+      "specs": {
+        "processor": "Broadcom BCM2712",
+        "gpu": "Broadcom VideoCore VII GPU",
+        "ram": "8GB",
+        "storage": "64-128GB",
+        "display": "7in touchscreen",
+        "battery": "9000mAh",
+        "operating_system": "LineageOS",
+        "connectivity": "Wi-Fi",
+        "cooling": "Active",
+        "controls": "Xbox style"
+      }
+    }
+  ],
+  "officialSellers": []
+}
